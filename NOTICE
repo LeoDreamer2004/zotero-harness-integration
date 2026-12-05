@@ -1,0 +1,7 @@
+Zotero Harness Integration
+Copyright (C) 2026 LeoDreamer
+
+This project includes bridge code restored from the earlier Zotero Paper Translator
+integration work and release tooling adapted from zotero-paper-translator
+(https://github.com/daniel5u/zotero-paper-translator, author daniel5u).
+Distributed under the GNU Affero General Public License, version 3.

@@ -1,0 +1,23 @@
+<vbox id="zhi-preferences">
+  <html:style>
+    #zhi-preferences .zhi-pref-row { display:grid; grid-template-columns:12em 1fr; gap:10px; align-items:center; margin:10px 0; }
+    #zhi-preferences input,#zhi-preferences select { width:100%; box-sizing:border-box; }
+    #zhi-preferences .zhi-note { color:var(--fill-secondary); margin:8px 0 16px; }
+    #zhi-preferences summary { margin-top:18px; cursor:pointer; }
+  </html:style>
+  <html:div class="zhi-pref-row"><html:label for="zhi-pref-client" data-l10n-id="zhi-client"/><html:select id="zhi-pref-client" preference="extensions.zotero-harness-integration.client">
+    <html:option value="codex-desktop">Codex Desktop</html:option><html:option value="codex-cli">Codex CLI</html:option>
+    <html:option value="dsh-desktop">DeepSeek Harness Desktop</html:option><html:option value="opencode-desktop">OpenCode Desktop</html:option><html:option value="opencode-cli">OpenCode CLI</html:option>
+  </html:select></html:div>
+  <html:p class="zhi-note" data-l10n-id="zhi-pref-note"/>
+  <html:details><html:summary data-l10n-id="zhi-pref-paths"/>
+    <html:div class="zhi-pref-row"><html:label for="zhi-pref-codex" data-l10n-id="zhi-pref-codex"/><html:input id="zhi-pref-codex" type="text" preference="extensions.zotero-harness-integration.codexPath" data-l10n-id="zhi-auto-path"/></html:div>
+    <html:div class="zhi-pref-row"><html:label for="zhi-pref-codex-backend" data-l10n-id="zhi-pref-codex-backend"/><html:input id="zhi-pref-codex-backend" type="text" preference="extensions.zotero-harness-integration.codexDesktopBackend" data-l10n-id="zhi-auto-path"/></html:div>
+    <html:div class="zhi-pref-row"><html:label for="zhi-pref-codex-home" data-l10n-id="zhi-pref-codex-home"/><html:input id="zhi-pref-codex-home" type="text" preference="extensions.zotero-harness-integration.codexDesktopHome" data-l10n-id="zhi-inherit-path"/></html:div>
+    <html:div class="zhi-pref-row"><html:label for="zhi-pref-dsh" data-l10n-id="zhi-pref-dsh"/><html:input id="zhi-pref-dsh" type="text" preference="extensions.zotero-harness-integration.dshPath" data-l10n-id="zhi-auto-path"/></html:div>
+    <html:div class="zhi-pref-row"><html:label for="zhi-pref-dsh-home" data-l10n-id="zhi-pref-dsh-home"/><html:input id="zhi-pref-dsh-home" type="text" preference="extensions.zotero-harness-integration.dshHome" data-l10n-id="zhi-inherit-path"/></html:div>
+    <html:div class="zhi-pref-row"><html:label for="zhi-pref-opencode" data-l10n-id="zhi-pref-opencode"/><html:input id="zhi-pref-opencode" type="text" preference="extensions.zotero-harness-integration.opencodePath" data-l10n-id="zhi-auto-path"/></html:div>
+    <html:div class="zhi-pref-row"><html:label for="zhi-pref-opencode-desktop" data-l10n-id="zhi-pref-opencode-desktop"/><html:input id="zhi-pref-opencode-desktop" type="text" preference="extensions.zotero-harness-integration.opencodeDesktopPath" data-l10n-id="zhi-auto-path"/></html:div>
+    <html:div class="zhi-pref-row"><html:label for="zhi-pref-terminal" data-l10n-id="zhi-pref-terminal"/><html:input id="zhi-pref-terminal" type="text" preference="extensions.zotero-harness-integration.terminalPath" data-l10n-id="zhi-auto-path"/></html:div>
+  </html:details>
+</vbox>

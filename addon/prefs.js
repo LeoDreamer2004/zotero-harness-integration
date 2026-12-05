@@ -1,0 +1,9 @@
+pref('extensions.zotero-harness-integration.client', 'codex-desktop');
+pref('extensions.zotero-harness-integration.codexPath', '');
+pref('extensions.zotero-harness-integration.codexDesktopBackend', '');
+pref('extensions.zotero-harness-integration.codexDesktopHome', '');
+pref('extensions.zotero-harness-integration.dshPath', '');
+pref('extensions.zotero-harness-integration.dshHome', '');
+pref('extensions.zotero-harness-integration.opencodePath', '');
+pref('extensions.zotero-harness-integration.opencodeDesktopPath', '');
+pref('extensions.zotero-harness-integration.terminalPath', '');

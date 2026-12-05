@@ -1,0 +1,22 @@
+.zhi-toolbar { display:flex; align-items:center; height:28px; flex-shrink:0; -moz-window-dragging:no-drag; }
+.zhi-launch { display:flex; align-items:center; box-sizing:border-box; height:28px; padding:3px 7px; border:0; border-radius:4px; font:inherit; color:var(--fill-primary, #222); background:transparent; white-space:nowrap; cursor:pointer; -moz-window-dragging:no-drag; }
+.zhi-launch:hover,.zhi-launch[aria-expanded="true"] { background:var(--fill-quinary, #eee); }
+.zhi-menu { position:fixed; z-index:10000; box-sizing:border-box; width:276px; padding:10px; border:1px solid var(--fill-tertiary, #ccc); border-radius:6px; background:var(--material-background, #fff); color:var(--fill-primary, #222); font:12px/1.5 system-ui,sans-serif; box-shadow:0 3px 14px #0002; }
+.zhi-menu[hidden],.zhi-menu [hidden] { display:none; }
+.zhi-menu select,.zhi-menu button { appearance:none; box-sizing:border-box; padding:5px 8px; border:1px solid var(--fill-tertiary, #ccc); border-radius:4px; font:inherit; color:inherit; background:var(--material-background, #fff); }
+.zhi-menu select { appearance:auto; width:100%; }
+.zhi-menu button { cursor:pointer; white-space:nowrap; }
+.zhi-menu button:not(:disabled):hover { background:var(--fill-quinary, #eee); }
+.zhi-menu button:disabled { opacity:.45; cursor:default; }
+.zhi-menu .zhi-primary { background:var(--accent-blue, #4072e5); color:#fff; border-color:transparent; font-weight:600; }
+.zhi-menu .zhi-primary:not(:disabled):hover { background:color-mix(in srgb, var(--accent-blue, #4072e5) 90%, #000); }
+.zhi-row { display:flex; gap:6px; margin-top:8px; }
+.zhi-header { align-items:center; margin-top:0; }
+.zhi-header>select { flex:1; min-width:0; width:auto; }
+.zhi-header>button { flex-shrink:0; }
+.zhi-row>.zhi-primary { flex:1; }
+.zhi-menu .zhi-subtle { border-color:transparent; background:transparent; color:var(--fill-secondary, #666); padding:2px 0; }
+.zhi-footer { justify-content:space-between; border-top:1px solid var(--fill-quinary, #ddd); padding-top:6px; }
+.zhi-status { margin-top:6px; color:var(--fill-secondary, #666); overflow-wrap:anywhere; }
+.zhi-status:empty { display:none; }
+.zhi-status.zhi-error { color:var(--accent-red, #b33); }
